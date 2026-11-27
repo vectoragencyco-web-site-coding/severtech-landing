@@ -508,6 +508,53 @@ const clientsDB = {
       dump: { priceHour: 4000, priceShift: 32000 }
     }
   },
+  specrazvitie: {
+    name: "Спецразвитие"
+  },
+  dorstroypartner: {
+    name: "Дорстройпартнер"
+  },
+  "observis-spec": {
+    name: "Обьсервис-спец"
+  },
+  autofive: {
+    name: "AutoFive"
+  },
+  hozdvor: {
+    name: "Хоздвор"
+  },
+  "kfk-metall": {
+    name: "КФК Металл"
+  },
+  "avtospecstroy-rg": {
+    name: "Автоспецстрой-Рг"
+  },
+  "ttk-inert": {
+    name: "ТТК Инерт",
+    nds: true,
+    equipment: {
+      jcb: {
+        priceHour: 3500,
+        priceShift: 28000,
+        title: "Экскаватор-погрузчик Case 695ST"
+      },
+      loader: {
+        priceHour: 3500,
+        priceShift: 28000,
+        title: "Фронтальный погрузчик SDLG"
+      },
+      bobcat: {
+        priceHour: 2500,
+        priceShift: 20000,
+        title: "Мини-погрузчик Doosan 450"
+      },
+      dump: {
+        priceHour: 2500,
+        priceShift: 20000,
+        title: "Самосвал"
+      }
+    }
+  },
   speckomtrans: {
     name: "СпецКомТранс",
     phone: "+7 (343) 288-50-05",
