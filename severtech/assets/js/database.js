@@ -555,6 +555,47 @@ const clientsDB = {
       }
     }
   },
+  kovsh: {
+    name: "Ковш"
+  },
+  sofrent: {
+    name: "Софрент"
+  },
+  "privezem-kom": {
+    name: "Привезем.ком"
+  },
+  "che-stroy": {
+    name: "Че-строй",
+    nds: true,
+    equipment: {
+      jcb: {
+        priceHour: 3500,
+        priceShift: 28000,
+        title: "Экскаватор-погрузчик"
+      },
+      loader: {
+        priceHour: 3500,
+        priceShift: 28000,
+        title: "Фронтальный погрузчик"
+      },
+      bobcat: {
+        priceHour: 2500,
+        priceShift: 20000,
+        title: "Мини-экскаватор Sunward SWE 35UF"
+      },
+      dump: {
+        priceHour: 2500,
+        priceShift: 20000,
+        title: "Самосвал"
+      }
+    }
+  },
+  stroyteh: {
+    name: "Стройтех"
+  },
+  samosvalov: {
+    name: "Самосвалов"
+  },
   speckomtrans: {
     name: "СпецКомТранс",
     phone: "+7 (343) 288-50-05",
