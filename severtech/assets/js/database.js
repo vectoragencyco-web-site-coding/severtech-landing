@@ -650,7 +650,60 @@ const clientsDB = {
     name: "АртТранс"
   },
   "kalininskiy-154": {
-    name: "Калининский-154"
+    name: "Калининский-154",
+    equipment: {
+      jcb: {
+        priceHour: 3800,
+        priceShift: 30400,
+        title: "Колёсный экскаватор Hyundai 210W"
+      },
+      dump: {
+        priceHour: 2800,
+        priceShift: 22400,
+        title: "Самосвалы Shacman / Howo и тонары"
+      },
+      loader: {
+        priceHour: 2500,
+        priceShift: 20000,
+        title: "Автовышка (автогидроподъёмник)"
+      }
+    }
+  },
+  geostroy: {
+    name: "Геострой"
+  },
+  "integral-plyus": {
+    name: "Интеграл-плюс"
+  },
+  rentkin: {
+    name: "РентКИН"
+  },
+  fortmontazh: {
+    name: "Фортмонтаж"
+  },
+  "kompaniya-po-arende-mini-pogruzchika-i-ekskavatora": {
+    name: "Компания по аренде мини-погрузчика и экскаватора",
+    equipment: {
+      bobcat: {
+        priceHour: 2500,
+        priceShift: 20000,
+        title: "Мини-погрузчик"
+      },
+      jcb: {
+        priceHour: 3500,
+        priceShift: 28000,
+        title: "Экскаватор"
+      }
+    }
+  },
+  palladastroynerud: {
+    name: "ПалладаСтройНеруд"
+  },
+  vsm: {
+    name: "Vsm"
+  },
+  "eks-group": {
+    name: "Eks-Group"
   },
   speckomtrans: {
     name: "СпецКомТранс",
