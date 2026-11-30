@@ -590,11 +590,67 @@ const clientsDB = {
       }
     }
   },
+  "siti-stroy": {
+    name: "Сити-строй"
+  },
   stroyteh: {
     name: "Стройтех"
   },
   samosvalov: {
     name: "Самосвалов"
+  },
+  avtolider: {
+    name: "Автолидер"
+  },
+  "btk-absolyut": {
+    name: "Бтк Абсолют"
+  },
+  "torgovo-transportnaya-kompaniya": {
+    name: "Торгово-транспортная компания"
+  },
+  samosvalyzdes: {
+    name: "СамосвалыЗдесь"
+  },
+  "ekspert-54": {
+    name: "Эксперт-54"
+  },
+  "dostavkin-54": {
+    name: "Доставкин 54",
+    equipment: {
+      loader: {
+        priceHour: 3500,
+        priceShift: 28000,
+        title: "Фронтальный погрузчик"
+      },
+      dump: {
+        priceHour: 2500,
+        priceShift: 20000,
+        title: "Самосвал КАМАЗ (15–20 тонн)"
+      },
+      bobcat: {
+        priceHour: 2200,
+        priceShift: 17600,
+        title: "Самосвал Nissan Diesel (5–10 тонн)"
+      }
+    }
+  },
+  "gtk-sibiryak": {
+    name: "ГТК Сибиряк"
+  },
+  "ask-kompaniya": {
+    name: "Аск Компания"
+  },
+  stroytehnika: {
+    name: "СтройТехника"
+  },
+  "grin-enerdzhi": {
+    name: "Грин Энерджи"
+  },
+  arttrans: {
+    name: "АртТранс"
+  },
+  "kalininskiy-154": {
+    name: "Калининский-154"
   },
   speckomtrans: {
     name: "СпецКомТранс",
