@@ -705,6 +705,107 @@ const clientsDB = {
   "eks-group": {
     name: "Eks-Group"
   },
+  "mitsar-volga": {
+    name: "Мицар-Волга"
+  },
+  spetstehsar: {
+    name: "СпецтехСар"
+  },
+  "gorod-stroy": {
+    name: "Город-строй"
+  },
+  "kompaniya-po-arende-ekskavatora-pogruzchika": {
+    name: "Компания по аренде экскаватора-погрузчика",
+    equipment: {
+      jcb: {
+        priceHour: 3000,
+        priceShift: 24000,
+        title: "Экскаватор-погрузчик"
+      }
+    }
+  },
+  "kompaniya-po-perevozke-stroitelnyh-materialov": {
+    name: "Компания по перевозке строительных материалов"
+  },
+  "prioritet-tehno": {
+    name: "Приоритет-Техно"
+  },
+  blagoustroystvo: {
+    name: "Благоустройство"
+  },
+  "peschanyy-dvor": {
+    name: "Песчаный двор"
+  },
+  "avtostoyanka-plyus": {
+    name: "Автостоянка Плюс"
+  },
+  spetsstroymehanizatsiya: {
+    name: "Спецстроймеханизация"
+  },
+  musorovoz124: {
+    name: "Мусоровоз124"
+  },
+  "transportnaya-kompaniya": {
+    name: "Транспортная компания"
+  },
+  "spets-car": {
+    name: "Спец-Car"
+  },
+  zarya: {
+    name: "Заря"
+  },
+  krasavto: {
+    name: "КрасАвто"
+  },
+  transmarket: {
+    name: "ТрансМаркет"
+  },
+  samovozov: {
+    name: "СамовозовЪ"
+  },
+  "bobket-uslugi": {
+    name: "Бобкэт-услуги",
+    equipment: {
+      loader: {
+        priceHour: 2200,
+        priceShift: 17600,
+        title: "Мини-погрузчик Bobcat"
+      }
+    }
+  },
+  "kurer-avto-m": {
+    name: "Курьер-авто м"
+  },
+  sayanstroy: {
+    name: "СаянСтрой"
+  },
+  "dsk-21": {
+    name: "Дск-21"
+  },
+  "krona-d": {
+    name: "Крона-д"
+  },
+  "alyans-beton": {
+    name: "Альянс бетон"
+  },
+  "bunker-trans": {
+    name: "Бункер Транс"
+  },
+  mehuborka: {
+    name: "Мехуборка"
+  },
+  ekograd: {
+    name: "Экоград"
+  },
+  geotehniks: {
+    name: "Геотехникс"
+  },
+  musstroyalyans: {
+    name: "МусСтройАльянс"
+  },
+  "kompaniya-po-okazaniyu-uslug-spetstehniki": {
+    name: "Компания по оказанию услуг спецтехники"
+  },
   speckomtrans: {
     name: "СпецКомТранс",
     phone: "+7 (343) 288-50-05",
